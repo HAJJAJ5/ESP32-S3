@@ -1,14 +1,15 @@
 # Tasks
 Status: Todo / Doing / Review / Done. Hours are rough guesses. The manager updates this with /sync.
+`needs check` = commits do not prove the real-world step; human must confirm.
 
 ## Stage 1 (weeks 1-2)
 | ID | Task | Owner | Est. h | Status | Needs |
 |---|---|---|---|---|---|
-| T01 | GitHub: add Adam, require 1 approval on main | Sohaib | 1 | Todo | - |
-| T02 | OpenCode and agents working on own device | Both | 2 | Todo | T01 |
+| T01 | GitHub: add Adam, require 1 approval on main | Sohaib | 1 | Todo (needs check) | - |
+| T02 | OpenCode and agents working on own device | Both | 2 | Doing (needs check) | T01 |
 | T03 | Draft contracts/ together: topics and JSON | Both | 3 | Todo | - |
-| T04 | Flash ESP32-S3 and read CSI | Sohaib | 10 | Todo | - |
-| T05 | Plot CSI: empty room vs walking | Sohaib | 5 | Todo | T04 |
+| T04 | Flash ESP32-S3 and read CSI | Sohaib | 10 | Todo (needs check) | - |
+| T05 | Plot CSI: empty room vs walking | Sohaib | 5 | Todo (needs check) | T04 |
 | T06 | Fake node in tools/ that publishes test messages | Adam | 4 | Todo | T03 |
 | T07 | Hub skeleton (Mosquitto + Python) that receives them | Adam | 8 | Todo | T03 |
 
@@ -21,3 +22,11 @@ Status: Todo / Doing / Review / Done. Hours are rough guesses. The manager updat
 | T11 | First recording session | Both | 4 | Todo | T08, T10 |
 
 Later stages are detailed at the sync after stage 2.
+
+## Sync notes — 2026-12-26
+- Source: commits `82769be`, `938a11b`, `eebf77a` (last 14 days), `plan/TASKS.md`, `reviews/`.
+- T02: `Doing (needs check)`. PR #1 (`eebf77a`) merged `.opencode/agents/*`, `.opencode/commands/*` and `AGENTS.md`. Running on both devices is not proven.
+- T01: `Todo (needs check)`. PR #1 shows the PR path works, but there is no `.github/` folder, no CODEOWNERS, and no proof Adam was added or main is protected.
+- T04, T05: `needs check`. Flashing and plotting can happen outside git; no test result or plot file yet.
+- No other task has commit evidence. `contracts/`, `firmware/`, `detection/`, `hub/`, `tools/` hold only `.gitkeep`.
+- No `[OPEN]` findings in `reviews/`. No FIX tasks.
