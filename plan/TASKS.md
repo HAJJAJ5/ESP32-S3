@@ -23,10 +23,12 @@ Status: Todo / Doing / Review / Done. Hours are rough guesses. The manager updat
 
 Later stages are detailed at the sync after stage 2.
 
-## Sync notes — 2026-12-26
-- Source: commits `82769be`, `938a11b`, `eebf77a` (last 14 days), `plan/TASKS.md`, `reviews/`.
+## Sync notes — 2026-12-26 (second sync, same day)
+- Source: commits `82769be`, `938a11b`, `eebf77a`, `9411991` (last 14 days), `plan/TASKS.md`, `reviews/`.
+- `9411991` ("first sync") changed only `plan/` and `briefs/`. It is manager work, not task progress by Sohaib or Adam.
 - T02: `Doing (needs check)`. PR #1 (`eebf77a`) merged `.opencode/agents/*`, `.opencode/commands/*` and `AGENTS.md`. Running on both devices is not proven.
 - T01: `Todo (needs check)`. PR #1 shows the PR path works, but there is no `.github/` folder, no CODEOWNERS, and no proof Adam was added or main is protected.
 - T04, T05: `needs check`. Flashing and plotting can happen outside git; no test result or plot file yet.
 - No other task has commit evidence. `contracts/`, `firmware/`, `detection/`, `hub/`, `tools/` hold only `.gitkeep`.
 - No `[OPEN]` findings in `reviews/`. No FIX tasks.
+- No status changed at this sync. Next sync: 2026-12-31.
