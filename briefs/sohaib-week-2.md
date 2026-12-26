@@ -1,6 +1,7 @@
 # Sohaib — Week 2 (2026-12-26)
 
 This replaces `briefs/sohaib-week-1.md`. Task IDs now match `plan/TASKS.md`.
+Second sync 2026-12-26: only manager files landed (`9411991`). Your tasks are unchanged.
 
 ## FIX items — TOP
 - None. `reviews/` is empty. No `[OPEN]` findings at this sync.
