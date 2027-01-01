@@ -22,21 +22,14 @@ Topic: home/home1/node/node1/heartbeat
 
 - The hub marks the node offline after 30 s without a heartbeat.
 
-## 3) "I am OK" button: node -> hub, MQTT
-
-Topic: home/home1/node/node1/ok
-{"v":1,"t_ms":150000}
-
-## 4) Fall event: from the hub, MQTT
+## 3) Fall event: from the hub, MQTT
 
 Topic: home/home1/event
 {"v":1,"event_id":"e-0001","type":"fall",
  "time":"2027-01-10T14:03:22+02:00",
  "node":"node1","confidence":0.82,"state":"new"}
 
-- state: new, cancelled, escalated, confirmed, false
-- The alarm is sent at once (state new), without waiting for the button.
-- If "I am OK" arrives within 15 s, the hub sends the same event_id with state cancelled.
+- state: new, escalated, confirmed, false
 
 ## Rules
 - Any change to this file needs both Sohaib and Adam.
