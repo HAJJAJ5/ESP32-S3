@@ -7,11 +7,11 @@ Status: Todo / Doing / Review / Done. Hours are rough guesses. The manager updat
 |---|---|---|---|---|---|
 | T01 | GitHub: add Adam, require 1 approval on main | Sohaib | 1 | Todo (needs check) | - |
 | T02 | OpenCode and agents working on own device | Both | 2 | Doing (needs check) | T01 |
-| T03 | Draft contracts/ together: topics and JSON | Both | 3 | Todo | - |
+| T03 | Agree and land contracts/ v0.1: UDP 5005 CSI + MQTT heartbeat/event | Both | 3 | Todo | - |
 | T04 | Flash ESP32-S3 and read CSI | Sohaib | 10 | Todo (needs check) | - |
 | T05 | Plot CSI: empty room vs walking | Sohaib | 5 | Todo (needs check) | T04 |
-| T06 | Fake node in tools/ that publishes test messages | Adam | 4 | Todo | T03 |
-| T07 | Hub skeleton (Mosquitto + Python) that receives them | Adam | 8 | Todo | T03 |
+| T06 | Fake node in tools/: UDP 5005 CSI + MQTT heartbeat | Adam | 4 | Todo | T03 |
+| T07 | Hub skeleton (Mosquitto + Python): listen UDP 5005 + MQTT | Adam | 8 | Todo | T03 |
 
 ## Stage 2 (weeks 3-4)
 | ID | Task | Owner | Est. h | Status | Needs |
@@ -32,3 +32,8 @@ Later stages are detailed at the sync after stage 2.
 - No other task has commit evidence. `contracts/`, `firmware/`, `detection/`, `hub/`, `tools/` hold only `.gitkeep`.
 - No `[OPEN]` findings in `reviews/`. No FIX tasks.
 - No status changed at this sync. Next sync: 2026-12-31.
+
+## Update — 2027-01-01 (contract v0.1, from Sohaib)
+- Sohaib pasted the agreed Messages v0.1 text. Full terms in `plan/LOG.md` and at the top of both week-2 briefs.
+- Key correction: CSI data goes over UDP port 5005, not MQTT. MQTT is only for heartbeat and fall event.
+- No status changed (T03 stays `Todo` until a merged PR adds the file to `contracts/`). No hours changed. Balance unchanged: Weeks 1-2 Sohaib 16 h / Adam 12 h + 5 h joint; Weeks 1-4 28 h each + 9 h joint.
